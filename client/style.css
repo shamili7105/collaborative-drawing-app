@@ -1,0 +1,53 @@
+/* client/style.css - clean responsive layout */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: #eaeaea;
+}
+
+/* Top toolbar */
+#toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #f5f5f5;
+  border-bottom: 1px solid #ccc;
+  padding: 8px 12px;
+  height: 55px;
+  box-sizing: border-box;
+}
+
+#toolbar label { font-size: 14px; display: flex; gap: 6px; align-items: center; }
+#toolbar input[type="color"], #toolbar input[type="range"] { cursor: pointer; }
+#toolbar button {
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: #fff;
+  padding: 6px 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+#toolbar button:hover { background: #eee; }
+button.active { background: #2b7cff; color: #fff; border-color: #2b7cff; }
+
+/* Canvas below toolbar */
+canvas {
+  position: absolute;
+  top: 55px; /* equal to toolbar height */
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 55px);
+  background: #fff;
+  cursor: crosshair;
+  display: block;
+}
